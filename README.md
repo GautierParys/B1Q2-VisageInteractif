@@ -4,7 +4,7 @@ Projet d'expérimentation interactive développé sous **p5.js** en 1ʳᵉ anné
 
 ---
 
-## 📌 Contexte & Concept
+## Contexte & Concept
 
 Le dispositif fonctionne comme un **miroir interactif** : il exploite le flux vidéo de la webcam pour analyser les expressions du visage en temps réel via un modèle de tracking facial. L'entité à l'écran reproduit instantanément les mouvements du regard et de la bouche de l'utilisateur.
 
@@ -12,7 +12,7 @@ Baptisée **Entity Unknown**, cette création mêle fragments minéraux, texture
 
 ---
 
-## 🎨 Direction artistique
+## Direction artistique
 
 - **Esthétique papercraft :** un rendu visuel brut et texturé, découpé façon collage.
 - **Animation artisanale :** cadence d'images volontairement réduite (8–12 fps) pour accentuer l'aspect artisanal et stop-motion.
@@ -20,7 +20,7 @@ Baptisée **Entity Unknown**, cette création mêle fragments minéraux, texture
 
 ---
 
-## 🖐️ Interactions & Fonctionnalités
+## Interactions & Fonctionnalités
 
 - **Tracking facial (FaceMesh) :** 
   - Détection de l'orientation de l'iris et de la pupille.
@@ -31,7 +31,7 @@ Baptisée **Entity Unknown**, cette création mêle fragments minéraux, texture
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 - **[p5.js](https://p5js.org/)** — Rendu graphique, canevas et animations.
 - **[ml5.js](https://ml5js.org/)** — Modèles de détection en temps réel (FaceMesh & HandPose).
