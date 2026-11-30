@@ -8,7 +8,7 @@ Projet d'expérimentation interactive développé sous **p5.js** en 1ʳᵉ anné
 
 Le dispositif fonctionne comme un **miroir interactif** : il exploite le flux vidéo de la webcam pour analyser les expressions du visage en temps réel via un modèle de tracking facial. L'entité à l'écran reproduit instantanément les mouvements du regard et de la bouche de l'utilisateur.
 
-Baptisée **Entity Unknown**, cette création mêle fragments minéraux, textures organiques et touches picturales pour composer un masque hybride en constante mutation.
+Baptisée **Entity Unknown**, cette création mêle différentes textures terrestres organiques afin de composer un masque hybride en constante mutation.
 
 ---
 
