@@ -16,7 +16,7 @@ Baptisée **Entity Unknown**, cette création mêle différentes textures terres
 
 - **Esthétique papercraft :** un rendu visuel brut et texturé, découpé façon collage.
 - **Animation artisanale :** cadence d'images volontairement réduite (8–12 fps) pour accentuer l'aspect artisanal et stop-motion.
-- **Déclinaisons :** plusieurs variations d'ambiances et de textures (eau, terre, textures picturales).
+- **Déclinaisons :** plusieurs variations d'ambiances et de textures (eau, terre, textures).
 
 ---
 
